@@ -1,0 +1,1 @@
+Ovo je sustav za cjenike i kataloge trgovačkih društava
